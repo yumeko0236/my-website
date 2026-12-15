@@ -1,0 +1,20 @@
+Liu, S., Fang, Z., Shi, H., & Guo, B. (2010). Summary of technology transfer. In Theory of Science and Technology Transfer and Applications (1st ed., pp. [insert page range if known]). Auerbach Publications.https://www.taylorfrancis.com/chapters/mono/10.1201/9781420087420-6/summary-technology-transfer-sifeng-liu-benhai-guo-zhigeng-fang-hongxing-shi
+
+Okie, J. G., et al. (2026). Three centuries of technological innovation: Opportunity is the mother of invention. Proceedings of the National Academy of Sciences, 123(26), e2525310123. https://doi.org/10.1073/pnas.2525310123
+
+United Nations. (n.d.). The impact of digital technologies. https://www.un.org/en/un75/impact-digital-technologies
+
+News & Star. (2025, May 28). Robot cat waiter serving customers at Whitehaven café. https://www.newsandstar.co.uk/news/25193488.robot-cat-waiter-serving-customers-whitehaven-cafe/
+
+KMUW. (2026, October 9). Cat robots rollin' out sushi rolls at Ninza locations. https://www.kmuw.org/podcast/in-the-mix/2026-10-09/cat-robots-rollin-out-sushi-rolls-at-ninza-locations
+
+Schraft, R. D. (2000). Service robots: Products, demonstrators, visions [Conference paper]. Fraunhofer-Institut für Produktionstechnik und Automatisierung IPA. https://publica.fraunhofer.de/entities/publication/40319d52-e2fb-46ab-9f30-57188a00ac00
+
+IBM Research. (2023, February 21). AI and neurotechnology. Communications of the ACM. https://cacm.acm.org
+
+National Geographic Society. (2026). Renewable energy. https://education.nationalgeographic.org
+
+National Quantum Computing Hub. (2025, September 9). What are quantum computers? https://www.nqch.org
+
+IBM Newsroom. (2026, November 10). IBM Quantum Nighthawk demonstrates new levels of speed and quality, with plans to scale beyond 1,000 qubits in 2027. https://newsroom.ibm.com
+
